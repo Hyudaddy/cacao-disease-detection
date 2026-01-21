@@ -1,0 +1,80 @@
+{
+  "model_name": "MobileNetV2",
+  "training_time_minutes": 125.69428626666667,
+  "val_accuracy": 0.5666666626930237,
+  "val_loss": 1.067981481552124,
+  "val_precision": 0.6821428537368774,
+  "val_recall": 0.39791667461395264,
+  "val_f1_score": 0.5628104434843221,
+  "confusion_matrix": [
+    [
+      113,
+      44,
+      26,
+      57
+    ],
+    [
+      56,
+      108,
+      16,
+      60
+    ],
+    [
+      18,
+      37,
+      156,
+      29
+    ],
+    [
+      26,
+      8,
+      39,
+      167
+    ]
+  ],
+  "classification_report": {
+    "Black_Pod_Final": {
+      "precision": 0.5305164319248826,
+      "recall": 0.4708333333333333,
+      "f1-score": 0.4988962472406181,
+      "support": 240.0
+    },
+    "Frosty_Final": {
+      "precision": 0.5482233502538071,
+      "recall": 0.45,
+      "f1-score": 0.494279176201373,
+      "support": 240.0
+    },
+    "Healthy_Final": {
+      "precision": 0.6582278481012658,
+      "recall": 0.65,
+      "f1-score": 0.6540880503144654,
+      "support": 240.0
+    },
+    "Witches_Final": {
+      "precision": 0.5335463258785943,
+      "recall": 0.6958333333333333,
+      "f1-score": 0.6039783001808319,
+      "support": 240.0
+    },
+    "accuracy": 0.5666666666666667,
+    "macro avg": {
+      "precision": 0.5676284890396375,
+      "recall": 0.5666666666666667,
+      "f1-score": 0.5628104434843221,
+      "support": 960.0
+    },
+    "weighted avg": {
+      "precision": 0.5676284890396375,
+      "recall": 0.5666666666666667,
+      "f1-score": 0.5628104434843221,
+      "support": 960.0
+    }
+  },
+  "class_names": [
+    "Black_Pod_Final",
+    "Frosty_Final",
+    "Healthy_Final",
+    "Witches_Final"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "model_name": "Cacao Disease Detection CNN",
+  "classes": [
+    "Black_Pod_Final",
+    "Frosty_Final",
+    "Healthy_Final",
+    "Witches_Final"
+  ],
+  "input_size": 224,
+  "architecture": "MobileNetV2 + Custom Layers",
+  "training_config": {
+    "batch_size": 32,
+    "epochs": 50,
+    "validation_split": 0.2,
+    "test_split": 0.1
+  }
+}

@@ -1,0 +1,429 @@
+[
+  {
+    "model_name": "DenseNet169",
+    "model_key": "densenet169",
+    "model_path": "/content/drive/MyDrive/cacao_models/DenseNet169.h5",
+    "accuracy": 0.6466666666666666,
+    "precision_macro": 0.6706707922377354,
+    "recall_macro": 0.6466666666666667,
+    "f1_macro": 0.640937912895878,
+    "per_class": {
+      "Black_Pod_Final": {
+        "precision": 0.8125,
+        "recall": 0.5633333333333334,
+        "f1": 0.6653543307086615,
+        "support": 300
+      },
+      "Frosty_Final": {
+        "precision": 0.66,
+        "recall": 0.44,
+        "f1": 0.528,
+        "support": 300
+      },
+      "Healthy_Final": {
+        "precision": 0.6864864864864865,
+        "recall": 0.8466666666666667,
+        "f1": 0.7582089552238805,
+        "support": 300
+      },
+      "Witches_Final": {
+        "precision": 0.523696682464455,
+        "recall": 0.7366666666666667,
+        "f1": 0.6121883656509696,
+        "support": 300
+      }
+    },
+    "confusion_matrix": [
+      [
+        169,
+        35,
+        33,
+        63
+      ],
+      [
+        25,
+        132,
+        24,
+        119
+      ],
+      [
+        2,
+        25,
+        254,
+        19
+      ],
+      [
+        12,
+        8,
+        59,
+        221
+      ]
+    ]
+  },
+  {
+    "model_name": "Xception",
+    "model_key": "xception",
+    "model_path": "/content/drive/MyDrive/cacao_models/Xception.h5",
+    "accuracy": 0.635,
+    "precision_macro": 0.6558328986793633,
+    "recall_macro": 0.635,
+    "f1_macro": 0.6349081490364068,
+    "per_class": {
+      "Black_Pod_Final": {
+        "precision": 0.7341772151898734,
+        "recall": 0.58,
+        "f1": 0.6480446927374302,
+        "support": 300
+      },
+      "Frosty_Final": {
+        "precision": 0.6565217391304348,
+        "recall": 0.5033333333333333,
+        "f1": 0.569811320754717,
+        "support": 300
+      },
+      "Healthy_Final": {
+        "precision": 0.7167235494880546,
+        "recall": 0.7,
+        "f1": 0.7082630691399663,
+        "support": 300
+      },
+      "Witches_Final": {
+        "precision": 0.5159090909090909,
+        "recall": 0.7566666666666667,
+        "f1": 0.6135135135135135,
+        "support": 300
+      }
+    },
+    "confusion_matrix": [
+      [
+        174,
+        41,
+        26,
+        59
+      ],
+      [
+        35,
+        151,
+        17,
+        97
+      ],
+      [
+        11,
+        22,
+        210,
+        57
+      ],
+      [
+        17,
+        16,
+        40,
+        227
+      ]
+    ]
+  },
+  {
+    "model_name": "InceptionV3",
+    "model_key": "inceptionv3",
+    "model_path": "/content/drive/MyDrive/cacao_models/InceptionV3.h5",
+    "accuracy": 0.615,
+    "precision_macro": 0.6345500793439074,
+    "recall_macro": 0.615,
+    "f1_macro": 0.6115178555816816,
+    "per_class": {
+      "Black_Pod_Final": {
+        "precision": 0.7307692307692307,
+        "recall": 0.5066666666666667,
+        "f1": 0.5984251968503937,
+        "support": 300
+      },
+      "Frosty_Final": {
+        "precision": 0.6415929203539823,
+        "recall": 0.48333333333333334,
+        "f1": 0.5513307984790875,
+        "support": 300
+      },
+      "Healthy_Final": {
+        "precision": 0.6470588235294118,
+        "recall": 0.7333333333333333,
+        "f1": 0.6875,
+        "support": 300
+      },
+      "Witches_Final": {
+        "precision": 0.5187793427230047,
+        "recall": 0.7366666666666667,
+        "f1": 0.6088154269972452,
+        "support": 300
+      }
+    },
+    "confusion_matrix": [
+      [
+        152,
+        47,
+        35,
+        66
+      ],
+      [
+        31,
+        145,
+        33,
+        91
+      ],
+      [
+        6,
+        26,
+        220,
+        48
+      ],
+      [
+        19,
+        8,
+        52,
+        221
+      ]
+    ]
+  },
+  {
+    "model_name": "VGG16",
+    "model_key": "vgg16",
+    "model_path": "/content/drive/MyDrive/cacao_models/VGG16.h5",
+    "accuracy": 0.5833333333333334,
+    "precision_macro": 0.6051172934940368,
+    "recall_macro": 0.5833333333333334,
+    "f1_macro": 0.5812741168726687,
+    "per_class": {
+      "Black_Pod_Final": {
+        "precision": 0.6467391304347826,
+        "recall": 0.39666666666666667,
+        "f1": 0.49173553719008267,
+        "support": 300
+      },
+      "Frosty_Final": {
+        "precision": 0.5076923076923077,
+        "recall": 0.55,
+        "f1": 0.528,
+        "support": 300
+      },
+      "Healthy_Final": {
+        "precision": 0.7660377358490567,
+        "recall": 0.6766666666666666,
+        "f1": 0.7185840707964601,
+        "support": 300
+      },
+      "Witches_Final": {
+        "precision": 0.5,
+        "recall": 0.71,
+        "f1": 0.5867768595041323,
+        "support": 300
+      }
+    },
+    "confusion_matrix": [
+      [
+        119,
+        90,
+        17,
+        74
+      ],
+      [
+        30,
+        165,
+        15,
+        90
+      ],
+      [
+        8,
+        40,
+        203,
+        49
+      ],
+      [
+        27,
+        30,
+        30,
+        213
+      ]
+    ]
+  },
+  {
+    "model_name": "MobileNetV2",
+    "model_key": "mobilenetv2",
+    "model_path": "C:\\Users\\hewer\\Desktop\\Cacao_Disease_detection\\models\\MobileNetV2.h5",
+    "accuracy": 0.5666666626930237,
+    "precision_macro": 0.5676284890396375,
+    "recall_macro": 0.5666666666666667,
+    "f1_macro": 0.5628104434843221,
+    "per_class": {
+      "Black_Pod_Final": {
+        "precision": 0.5305164319248826,
+        "recall": 0.4708333333333333,
+        "f1": 0.4988962472406181,
+        "support": 240
+      },
+      "Frosty_Final": {
+        "precision": 0.5482233502538071,
+        "recall": 0.45,
+        "f1": 0.494279176201373,
+        "support": 240
+      },
+      "Healthy_Final": {
+        "precision": 0.6582278481012658,
+        "recall": 0.65,
+        "f1": 0.6540880503144654,
+        "support": 240
+      },
+      "Witches_Final": {
+        "precision": 0.5335463258785943,
+        "recall": 0.6958333333333333,
+        "f1": 0.6039783001808319,
+        "support": 240
+      }
+    },
+    "confusion_matrix": [
+      [
+        113,
+        44,
+        26,
+        57
+      ],
+      [
+        56,
+        108,
+        16,
+        60
+      ],
+      [
+        18,
+        37,
+        156,
+        29
+      ],
+      [
+        26,
+        8,
+        39,
+        167
+      ]
+    ]
+  },
+  {
+    "model_name": "ResNet50",
+    "model_key": "resnet50",
+    "model_path": "/content/drive/MyDrive/cacao_models/ResNet50.h5",
+    "accuracy": 0.325,
+    "precision_macro": 0.28736699457940174,
+    "recall_macro": 0.325,
+    "f1_macro": 0.21799607110176739,
+    "per_class": {
+      "Black_Pod_Final": {
+        "precision": 0.32593856655290104,
+        "recall": 0.6366666666666667,
+        "f1": 0.43115124153498874,
+        "support": 300
+      },
+      "Frosty_Final": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 300
+      },
+      "Healthy_Final": {
+        "precision": 0.5,
+        "recall": 0.0033333333333333335,
+        "f1": 0.006622516556291391,
+        "support": 300
+      },
+      "Witches_Final": {
+        "precision": 0.3235294117647059,
+        "recall": 0.66,
+        "f1": 0.4342105263157895,
+        "support": 300
+      }
+    },
+    "confusion_matrix": [
+      [
+        191,
+        0,
+        0,
+        109
+      ],
+      [
+        152,
+        0,
+        1,
+        147
+      ],
+      [
+        141,
+        0,
+        1,
+        158
+      ],
+      [
+        102,
+        0,
+        0,
+        198
+      ]
+    ]
+  },
+  {
+    "model_name": "InceptionResNetV2",
+    "model_key": "inceptionresnetv2",
+    "model_path": "/content/drive/MyDrive/cacao_models/InceptionResNetV2.h5",
+    "accuracy": 0.25,
+    "precision_macro": 0.0625,
+    "recall_macro": 0.25,
+    "f1_macro": 0.1,
+    "per_class": {
+      "Black_Pod_Final": {
+        "precision": 0.25,
+        "recall": 1.0,
+        "f1": 0.4,
+        "support": 300
+      },
+      "Frosty_Final": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 300
+      },
+      "Healthy_Final": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 300
+      },
+      "Witches_Final": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 300
+      }
+    },
+    "confusion_matrix": [
+      [
+        300,
+        0,
+        0,
+        0
+      ],
+      [
+        300,
+        0,
+        0,
+        0
+      ],
+      [
+        300,
+        0,
+        0,
+        0
+      ],
+      [
+        300,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+]

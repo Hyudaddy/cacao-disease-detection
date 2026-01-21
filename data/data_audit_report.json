@@ -1,0 +1,39 @@
+{
+  "total_files": 4800,
+  "valid_images": 4800,
+  "invalid_files": [],
+  "corrupted_images": [],
+  "small_images": [],
+  "duplicates": [],
+  "class_stats": {
+    "Black_Pod_Final": {
+      "total": 1200,
+      "valid": 1200,
+      "invalid": 0,
+      "corrupted": 0,
+      "small": 0
+    },
+    "Frosty_Final": {
+      "total": 1200,
+      "valid": 1200,
+      "invalid": 0,
+      "corrupted": 0,
+      "small": 0
+    },
+    "Healthy_Final": {
+      "total": 1200,
+      "valid": 1200,
+      "invalid": 0,
+      "corrupted": 0,
+      "small": 0
+    },
+    "Witches_Final": {
+      "total": 1200,
+      "valid": 1200,
+      "invalid": 0,
+      "corrupted": 0,
+      "small": 0
+    }
+  },
+  "file_hashes": {}
+}
