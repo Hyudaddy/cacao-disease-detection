@@ -6,8 +6,18 @@ import os
 import tensorflow as tf
 from tensorflow import keras  # type: ignore
 
+import sys
+from pathlib import Path
+
+# Add project root to sys.path to allow importing config
+project_root = Path(__file__).parent.parent.absolute()
+if str(project_root) not in sys.path:
+    sys.path.append(str(project_root))
+
+import config
+
 # Configuration
-MODEL_PATH = r"C:\Users\HYUDADDY\Desktop\Cacao_Disease_detection\model.h5"
+MODEL_PATH = config.DEFAULT_MODEL
 
 def main():
     """Main test function."""

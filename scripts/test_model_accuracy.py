@@ -7,10 +7,20 @@ import numpy as np
 from PIL import Image
 import tensorflow as tf
 
+import sys
+from pathlib import Path
+
+# Add project root to sys.path to allow importing config
+project_root = Path(__file__).parent.parent.absolute()
+if str(project_root) not in sys.path:
+    sys.path.append(str(project_root))
+
+import config
+
 # Configuration
-MODEL_PATH = r"C:\Users\HYUDADDY\Desktop\Cacao_Disease_detection\model.h5"
-DATASET_PATH = r"C:\Users\HYUDADDY\Desktop\Data_set"
-IMG_SIZE = 224
+MODEL_PATH = config.DEFAULT_MODEL
+DATASET_PATH = config.DATASET_PATH
+IMG_SIZE = config.IMG_SIZE
 
 # Class mapping (same as in train_model.py)
 CLASS_NAMES = ["Black_Pod_Final", "Frosty_Final", "Healthy_Final", "Witches_Final"]
